@@ -1,0 +1,73 @@
+.base-drawer {
+  @apply fixed inset-0 z-50 flex justify-end;
+
+  &__overlay {
+    @apply absolute inset-0 bg-black/40;
+  }
+
+  &__panel {
+    @apply relative bg-white w-full max-w-full h-full flex flex-col shadow-xl;
+
+    @media (min-width: 768px) {
+      @apply w-110;
+    }
+  }
+
+  &__header {
+    @apply flex items-center justify-between py-3 px-4 border-b border-slate-200;
+
+    @media (min-width: 768px) {
+      @apply py-4 px-5;
+    }
+  }
+
+  &__title {
+    @apply text-[15px] font-semibold text-slate-800 m-0;
+  }
+
+  &__header-actions {
+    @apply flex items-center gap-1;
+  }
+
+  &__close {
+    @apply flex items-center justify-center w-7 h-7 rounded-md border-none bg-transparent text-slate-500 cursor-pointer transition-colors duration-150;
+
+    &:hover {
+      @apply bg-slate-100;
+    }
+  }
+
+  &__body {
+    @apply flex-1 overflow-y-auto py-3 px-4;
+
+    @media (min-width: 768px) {
+      @apply py-4 px-5;
+    }
+  }
+
+  &__footer {
+    @apply py-3 px-4 border-t border-slate-200 flex justify-end;
+
+    @media (min-width: 768px) {
+      @apply px-5;
+    }
+  }
+}
+
+.base-drawer-enter-active,
+.base-drawer-leave-active {
+  @apply transition-opacity duration-200;
+
+  .base-drawer__panel {
+    @apply transition-transform duration-250 ease-in-out;
+  }
+}
+
+.base-drawer-enter-from,
+.base-drawer-leave-to {
+  @apply opacity-0;
+
+  .base-drawer__panel {
+    @apply translate-x-full;
+  }
+}

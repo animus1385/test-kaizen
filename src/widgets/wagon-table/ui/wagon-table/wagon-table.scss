@@ -1,0 +1,32 @@
+.wagon-table {
+	@apply bg-white rounded-xl border border-slate-200 overflow-hidden min-h-0 flex flex-col;
+
+	@media (max-width: 767px) {
+		@apply rounded-lg;
+	}
+
+	&__scroll {
+		@apply overflow-auto min-h-0;
+		-webkit-overflow-scrolling: touch;
+	}
+
+	&__table {
+		@apply w-full border-collapse;
+	}
+
+	&__footer {
+		@apply flex flex-col gap-2 items-center py-2 px-3;
+
+		@media (min-width: 768px) {
+			@apply flex-row justify-between py-2.5 px-4 gap-0;
+		}
+	}
+
+	&__range {
+		@apply text-xs text-slate-500;
+
+		@media (min-width: 768px) {
+			@apply text-sm;
+		}
+	}
+}

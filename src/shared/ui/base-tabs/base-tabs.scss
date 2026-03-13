@@ -1,0 +1,25 @@
+.base-tabs {
+  @apply flex border-b border-slate-200 overflow-x-auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+
+  &__item {
+    @apply py-2 px-3 text-xs font-medium text-slate-500 bg-transparent border-none border-b-2 border-transparent cursor-pointer transition-all duration-150 whitespace-nowrap;
+
+    @media (min-width: 768px) {
+      @apply py-2.5 px-4 text-sm;
+    }
+
+    &:hover {
+      @apply text-slate-800;
+    }
+
+    &--active {
+      @apply text-orange-500 border-b-orange-500;
+    }
+  }
+}

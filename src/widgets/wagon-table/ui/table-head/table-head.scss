@@ -1,0 +1,43 @@
+.table-head {
+	@apply sticky top-0 z-10 bg-slate-50;
+
+	&__cell {
+		@apply p-[10px_12px] text-[10px] font-semibold text-slate-500 uppercase tracking-wide border-b border-slate-200;
+
+		@media (min-width: 768px) {
+			@apply text-[11px];
+		}
+
+		&--left {
+			@apply text-left;
+		}
+
+		&--right {
+			@apply text-right;
+		}
+
+		&--center {
+			@apply text-center;
+		}
+
+		&--sortable {
+			@apply cursor-pointer select-none;
+
+			&:hover {
+				@apply text-slate-800;
+			}
+		}
+	}
+
+	&__label {
+		@apply flex items-center gap-1;
+	}
+
+	&__sort-icon {
+		@apply text-orange-500 transition-transform duration-150;
+
+		&--desc {
+			@apply rotate-180;
+		}
+	}
+}

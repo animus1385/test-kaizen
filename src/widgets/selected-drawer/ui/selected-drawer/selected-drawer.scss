@@ -1,0 +1,19 @@
+.selected-drawer {
+	@apply flex flex-col gap-4;
+
+	&__empty {
+		@apply py-8 text-center text-sm text-slate-400;
+	}
+
+	&__list {
+		@apply list-none p-0 m-0 flex flex-col;
+	}
+
+	&__item {
+		@apply py-2.5 text-sm text-slate-800 border-b border-slate-100;
+
+		&:last-child {
+			@apply border-b-0;
+		}
+	}
+}

@@ -1,0 +1,39 @@
+.base-button {
+  @apply inline-flex items-center gap-1.5 rounded-lg font-medium cursor-pointer transition-all duration-150 border border-transparent whitespace-nowrap;
+
+  &:disabled {
+    @apply opacity-50 cursor-not-allowed;
+  }
+
+  &--sm {
+    @apply px-2.5 py-1 text-xs;
+  }
+
+  &--md {
+    @apply px-3.5 py-2 text-sm;
+  }
+
+  &--primary {
+    @apply bg-orange-500 text-white border-orange-500;
+
+    &:hover:not(:disabled) {
+      @apply bg-orange-600;
+    }
+  }
+
+  &--secondary {
+    @apply bg-white text-slate-800 border-slate-200;
+
+    &:hover:not(:disabled) {
+      @apply bg-slate-50;
+    }
+  }
+
+  &--ghost {
+    @apply bg-transparent text-slate-500;
+
+    &:hover:not(:disabled) {
+      @apply bg-slate-100;
+    }
+  }
+}

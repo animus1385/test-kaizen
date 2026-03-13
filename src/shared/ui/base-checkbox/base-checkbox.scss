@@ -1,0 +1,27 @@
+.base-checkbox {
+  @apply flex items-center cursor-pointer select-none relative;
+
+  &--disabled {
+    @apply opacity-50 cursor-not-allowed;
+  }
+
+  &__input {
+    @apply sr-only;
+
+    &:focus-visible + .base-checkbox__box {
+      @apply ring-2 ring-orange-500/30;
+    }
+  }
+
+  &__box {
+    @apply w-[18px] h-[18px] border-2 border-slate-300 rounded flex items-center justify-center shrink-0 transition-colors duration-150;
+
+    &--active {
+      @apply bg-orange-500 border-orange-500;
+    }
+  }
+
+  &__icon {
+    @apply text-white;
+  }
+}

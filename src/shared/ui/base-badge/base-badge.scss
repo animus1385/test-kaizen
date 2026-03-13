@@ -1,0 +1,15 @@
+.base-badge {
+  @apply inline-flex items-center py-0.5 px-2 rounded-md text-xs font-medium whitespace-nowrap;
+
+  &--green {
+    @apply bg-green-100 text-green-700;
+  }
+
+  &--red {
+    @apply bg-red-50 text-red-600;
+  }
+
+  &--gray {
+    @apply bg-slate-100 text-slate-500;
+  }
+}

@@ -1,0 +1,39 @@
+.table-row {
+  @apply border-b border-slate-100 transition-colors duration-100;
+
+  &:hover {
+    @apply bg-slate-50;
+  }
+
+  &--selected {
+    @apply bg-orange-50;
+
+    &:hover {
+      @apply bg-orange-100;
+    }
+  }
+
+  &__cell {
+    @apply py-1.5 px-2 text-xs text-slate-800 whitespace-nowrap align-middle;
+
+    @media (min-width: 768px) {
+      @apply py-2 px-3 text-sm;
+    }
+
+    &--left {
+      @apply text-left;
+    }
+
+    &--right {
+      @apply text-right tabular-nums;
+    }
+
+    &--center {
+      @apply text-center;
+    }
+
+    &--mono {
+      @apply font-mono font-medium;
+    }
+  }
+}

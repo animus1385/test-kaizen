@@ -1,0 +1,19 @@
+.wagon-list-page {
+  @apply flex flex-col gap-3 p-3 h-dvh overflow-hidden m-auto;
+
+  @media (min-width: 768px) {
+    @apply p-4 gap-4;
+  }
+
+  @media (min-width: 1024px) {
+    @apply p-5;
+  }
+
+  @media (min-width: 1440px) {
+    @apply p-6 max-w-360;
+  }
+
+  @media (min-width: 1920px) {
+    @apply max-w-480;
+  }
+}

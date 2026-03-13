@@ -1,0 +1,32 @@
+.base-dropdown {
+  @apply relative;
+
+  &__menu {
+    @apply absolute right-0 z-20 mt-1 min-w-[220px] bg-white rounded-lg shadow-lg border border-slate-200 py-1 list-none;
+  }
+
+  &__item {
+    @apply block w-full text-left py-2 px-3.5 text-sm text-slate-800 bg-transparent border-none cursor-pointer transition-colors duration-100;
+
+    &:hover:not(:disabled) {
+      @apply bg-slate-50;
+    }
+
+    &:disabled {
+      @apply opacity-40 cursor-not-allowed;
+    }
+  }
+}
+
+.base-dropdown-enter-active {
+  @apply transition-all duration-100 ease-out;
+}
+
+.base-dropdown-leave-active {
+  @apply transition-all duration-75 ease-in;
+}
+
+.base-dropdown-enter-from,
+.base-dropdown-leave-to {
+  @apply opacity-0 scale-95;
+}

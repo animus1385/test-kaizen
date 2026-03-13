@@ -1,0 +1,47 @@
+.wagon-toolbar {
+	@apply flex flex-col;
+
+	&__top {
+		@apply flex flex-col gap-2 mb-3;
+
+		@media (min-width: 768px) {
+			@apply flex-row items-center justify-between mb-4 gap-0;
+		}
+	}
+
+	&__title {
+		@apply text-base font-semibold text-slate-800 m-0;
+
+		@media (min-width: 768px) {
+			@apply text-lg;
+		}
+	}
+
+	&__stats {
+		@apply flex items-center;
+	}
+
+	&__row {
+		@apply flex flex-col gap-3;
+
+		@media (min-width: 768px) {
+			@apply flex-row items-center justify-between gap-0;
+		}
+	}
+
+	&__actions {
+		@apply flex items-center gap-2 flex-wrap;
+	}
+
+	&__selected {
+		@apply text-sm font-medium text-orange-500;
+	}
+
+	&__menu-btn {
+		@apply flex items-center justify-center w-8 h-8 rounded-lg border border-slate-200 bg-white text-slate-500 cursor-pointer transition-colors duration-100;
+
+		&:hover {
+			@apply bg-slate-50;
+		}
+	}
+}
